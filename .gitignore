@@ -1,0 +1,19 @@
+# Visual Studio
+.vs
+.user
+.suo
+.userosscache
+.sln.docstates
+
+# Build output
+bin
+obj
+
+# DNN package output
+install
+Package
+ResourcesZip
+
+# OS files
+Thumbs.db
+.DS_Store
